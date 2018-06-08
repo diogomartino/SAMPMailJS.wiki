@@ -27,3 +27,16 @@ The script was only tested with the version **v10.3.0**, it may not work with an
 ### strlib.inc
 
 Make sure you have **strlib.inc** installed. You can download it from [here](https://github.com/oscar-broman/strlib).
+
+
+### NodeJS Packages Dependencies
+
+With NodeJS installed, open the command line and run these commands:
+
+> npm install nodemailer --save
+
+> npm install http --save
+
+> npm install url --save
+
+> npm install fs --save
