@@ -15,6 +15,8 @@ To run the script, navigate to the folder and simply execute it using **node sam
 
 The script was only tested with the version **v10.3.0**, it may not work with an older version of NodeJS.
 
+Check how to install NodeJS [here](https://github.com/bruxo00/SAMPMailJS/wiki/Home/_edit#useful-links).
+
 
 ### sampmailjs.inc
 
