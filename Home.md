@@ -10,6 +10,8 @@
 
 [How to setup GMAIL API](https://github.com/bruxo00/SAMPMailJS/wiki/How-to-setup-GMAIL-API)
 
+[How to setup all the scripts](https://github.com/bruxo00/SAMPMailJS/wiki/How-to-setup)
+
 [How to use it WITHOUT TEMPLATES](https://github.com/bruxo00/SAMPMailJS/wiki/How-to-use-it-%5Bwithout-templates%5D)
 
 [How to use it WITH TEMPLATES](https://github.com/bruxo00/SAMPMailJS/wiki/How-to-use-it-%5Bwith-templates%5D)
