@@ -1,4 +1,4 @@
-# HOW TO USE IT [without templates]
+# HOW TO USE IT [WITHOUT TEMPLATES]
 
 It's really simple, since you only have a function to use. **HTML is fully supported**.
 
