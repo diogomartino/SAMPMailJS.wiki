@@ -6,7 +6,7 @@ It's really simple, since you only have a function to use. **HTML is fully suppo
 
 ##### EXAMPLE
 
-`SendEmail("It's me", "diogo.martino10@gmail.com", "This is a subject test", "Hello! This is a test from SAMPMailJS. This is the email body!");`
+`SendEmail("It's me", "**********@gmail.com", "This is a subject test", "Hello! This is a test from SAMPMailJS. This is the email body!");`
 
 The email recieved:
 
