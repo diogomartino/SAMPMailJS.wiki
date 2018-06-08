@@ -8,7 +8,7 @@
 
 ### ENGLISH
 
-[How to setup GMAIl API](https://github.com/bruxo00/SAMPMailJS/wiki/How-to-setup-GMAIL-API)
+[How to setup GMAIL API](https://github.com/bruxo00/SAMPMailJS/wiki/How-to-setup-GMAIL-API)
 
 [How to use it WITHOUT TEMPLATES](https://github.com/bruxo00/SAMPMailJS/wiki/How-to-use-it-%5Bwithout-templates%5D)
 
