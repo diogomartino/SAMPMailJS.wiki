@@ -21,7 +21,7 @@
 14. Click on **Step 2**, and save your Refresh Token somewhere, you will need it later.
 ![6](https://i.gyazo.com/11911fc95210c954febfd9e763489148.png)
 
-No fim de tudo, devem ter:
+By now you should have:
 * Client ID
 * Client secret
 * Refresh Token
