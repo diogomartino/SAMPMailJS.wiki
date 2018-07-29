@@ -1,12 +1,12 @@
 # HOW TO USE IT [WITH TEMPLATES]
 
-The templates are html files that are stored in the same folder as the NodeJS script, that can be used to optimize the email sending to your players. Instead of sending the whole .html file from your SAMP server to the NodeJS server, you can reduce the load of the game server by using templates, and only sending the essential. Let's see:
+The templates are html files that are stored in the **./templates** folder, that can be used to optimize the email sending to your players. Instead of sending the whole .html file from your SAMP server to the NodeJS server, you can reduce the load of the game server by using templates, and only sending the essential. Let's see:
 
 `SendEmail(name[], to[], subject[], text[], bool:isTemplate = false, templateName[] = "default.html")`
 
 ##### EXAMPLE
 
-We have the **default.html** template, that is in the repository aswell. The template is [THIS ONE](https://github.com/bruxo00/SAMPMailJS/blob/master/default.html), and look like this:
+We have the **default.html** template, that is in the repository aswell. The template is [THIS ONE](https://github.com/bruxo00/SAMPMailJS/blob/master/templates/default.html), and look like this:
 
 **-----------------------------------------------------------------------------------------------**
 
