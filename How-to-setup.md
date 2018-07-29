@@ -4,6 +4,11 @@
 
 If you are using GMAIL SMTP server, rename the **config.json.gmail** to **config.json**. If you are using another type of SMTP server, rename the **config.json.custom** to **config.json**. Edit the config files with your credentials. [If you don't know your GMAIL credentials, click here](https://github.com/bruxo00/SAMPMailJS/wiki/How-to-setup-GMAIL-API). If you are using any other kind of SMTP server, please make sure you add the right auth settings in the config file.
 
+* ###### machineIp: normally your external IP. If you are using in the localhost, use your internal IP. 127.0.0.1 will not work for other computers, even if they are in the same local network.
+* ###### listenPort: the port that the script will be listening to.
+* ###### httpPassword: must be the same as SAMPMAILJS_PASSWORD on the include.
+* ###### httpPassword: when set to true, it prints additional info in the console.
+
 
 ### sampmailjs.inc
 
