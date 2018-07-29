@@ -2,18 +2,7 @@
 
 ### sampmail.js
 
-Edit the file and change the configuration settings. 
-
-* ###### localIP: Your host IP. If you are using a VPS, set up your external IP. 
-* ###### port: The port you want your script to listen.
-* ###### httpPassword: Make sure it is the same password as you have on your include define.
-* ###### google_Account: The account you will be sending emails from.
-* ###### google_ClientID, google_ClientSecret, google_RefreshToken: Please see [How to setup GMAIL API](https://github.com/bruxo00/SAMPMailJS/wiki/How-to-setup-GMAIL-API) to get these.
-* ###### detailedDebug: When set to 1, prints the sent emails on console.
-
-To run the script, navigate to the folder and simply execute it using **node sampmail.js**
-
-The script was only tested with the version **v10.3.0**, it may not work with an older version of NodeJS.
+If you are using GMAIL SMTP server, rename the **config.json.gmail** to **config.json**. If you are using another type of SMTP server, rename the **config.json.custom** to **config.json**. Edit the config files with your credentials. [If you don't know your GMAIL credentials, click here](https://github.com/bruxo00/SAMPMailJS/wiki/How-to-setup-GMAIL-API). If you are using any other kind of SMTP server, please make sure you add the right auth settings in the config file.
 
 
 ### sampmailjs.inc
