@@ -9,6 +9,8 @@ If you are using GMAIL SMTP server, rename the **config.json.gmail** to **config
 * ###### httpPassword: must be the same as SAMPMAILJS_PASSWORD on the include.
 * ###### httpPassword: when set to true, it prints additional info in the console.
 
+To start the script, navigate to the folder it is in and do **node sampmail.js**.
+
 
 ### sampmailjs.inc
 
