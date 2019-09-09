@@ -27,12 +27,6 @@ Make sure you have **strlib.inc** installed. You can download it from [here](htt
 
 ### NodeJS Packages Dependencies
 
-With NodeJS installed, open the command line and run these commands:
+With NodeJS installed, open the command line, navigate to the .js directory and run:
 
-> npm install nodemailer --save
-
-> npm install http --save
-
-> npm install url --save
-
-> npm install fs --save
+**npm install**
