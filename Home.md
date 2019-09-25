@@ -8,7 +8,9 @@
 
 ### ENGLISH
 
-[How to setup SAMPMailJS](https://github.com/bruxo00/SAMPMailJS/wiki/How-to-setup)
+[How to setup SAMPMailJS (written)](https://github.com/bruxo00/SAMPMailJS/wiki/How-to-setup)
+
+[How to setup SAMPMailJS (video)](https://www.youtube.com/watch?v=n5V3E5x8FxY)
 
 [How to get credentials from GMAIL](https://github.com/bruxo00/SAMPMailJS/wiki/How-to-setup-GMAIL-API)
 
